@@ -1,0 +1,15 @@
+# Deliberate P0 baseline. requirements.txt locks the tested transitive environment.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+hmmlearn==0.3.3
+simpy==4.1.1
+fastf1==3.6.1
+lightkurve==2.5.1
+astropy==7.0.2
+plotly==6.1.2
+streamlit==1.45.1
+openpyxl==3.1.5
+pytest==8.3.5
+joblib==1.5.1
